@@ -1,0 +1,6 @@
+{
+  "name": "PesaWave",
+  "description": "Your Money. Your Momentum. A Kenyan digital earnings and M-Pesa payment management platform with Paystack STK Push integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
